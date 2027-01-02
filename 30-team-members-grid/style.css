@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Container */
+.team-page {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 56px 22px;
+}
+
+/* Header */
+.team-header {
+    text-align: center;
+    margin-bottom: 44px;
+}
+
+.team-header h1 {
+    font-size: 34px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.team-header p {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+/* Member Card */
+.member-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 30px 24px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.avatar {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    margin: 0 auto 16px auto;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar.blue {
+    background-color: #2563eb;
+}
+
+.avatar.teal {
+    background-color: #0d9488;
+}
+
+.avatar.amber {
+    background-color: #d97706;
+}
+
+.avatar.rose {
+    background-color: #e11d48;
+}
+
+.member-card h2 {
+    font-size: 20px;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.role {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #475569;
+}
