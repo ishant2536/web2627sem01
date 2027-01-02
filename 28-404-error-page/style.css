@@ -1,0 +1,96 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Centering Stage */
+.error-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+    text-align: center;
+}
+
+/* Error Box */
+.error-content {
+    max-width: 560px;
+}
+
+.error-code {
+    font-size: 132px;
+    font-weight: 800;
+    line-height: 1;
+    color: #38bdf8;
+    letter-spacing: 6px;
+    margin-bottom: 12px;
+    text-shadow: 0 10px 26px rgba(56, 189, 248, 0.25);
+}
+
+.error-content h1 {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.error-message {
+    font-size: 16px;
+    color: #94a3b8;
+    margin-bottom: 32px;
+}
+
+/* Action Buttons */
+.error-actions {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.home-btn,
+.support-btn {
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.home-btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.home-btn:hover {
+    background-color: #7dd3fc;
+}
+
+.support-btn {
+    border: 1px solid #475569;
+    color: #e2e8f0;
+}
+
+.support-btn:hover {
+    border-color: #94a3b8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 520px) {
+    .error-code {
+        font-size: 96px;
+    }
+
+    .error-actions {
+        flex-direction: column;
+    }
+}
