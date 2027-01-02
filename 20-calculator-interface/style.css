@@ -1,0 +1,113 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #e5e7eb;
+    color: #ffffff;
+}
+
+/* Centering Stage */
+.calc-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Calculator Body */
+.calculator {
+    width: 100%;
+    max-width: 340px;
+    background-color: #18181b;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.28);
+}
+
+/* Display Screen */
+.calc-display {
+    background-color: #27272a;
+    border-radius: 14px;
+    padding: 20px 18px;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.expression {
+    font-size: 14px;
+    color: #a1a1aa;
+    margin-bottom: 6px;
+}
+
+.result {
+    font-size: 38px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* CSS Grid Keypad */
+.keypad-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Standard Keys */
+.key {
+    height: 60px;
+    border: none;
+    border-radius: 14px;
+    background-color: #3f3f46;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.key:hover {
+    background-color: #52525b;
+}
+
+/* Utility Keys */
+.key-utility {
+    background-color: #71717a;
+    color: #ffffff;
+}
+
+.key-utility:hover {
+    background-color: #a1a1aa;
+    color: #18181b;
+}
+
+/* Operator Keys */
+.key-operator {
+    background-color: #f97316;
+    color: #ffffff;
+}
+
+.key-operator:hover {
+    background-color: #fb923c;
+}
+
+/* Zero Key Spans Two Columns */
+.key-zero {
+    grid-column: span 2;
+}
+
+/* Equals Key */
+.key-equals {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.key-equals:hover {
+    background-color: #34d399;
+}
