@@ -1,0 +1,130 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #1e1b4b;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #4c1d95;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    font-size: 15px;
+    color: #5b21b6;
+}
+
+/* Main Container */
+.grid-page {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Demo Panel */
+.demo-panel {
+    background-color: #ffffff;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.demo-panel h2 {
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.code-line {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    color: #6d28d9;
+    margin-bottom: 16px;
+}
+
+/* Shared Grid Box */
+.grid-container {
+    display: grid;
+    gap: 16px;
+    background-color: #f5f3ff;
+    border: 2px dashed #c4b5fd;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.cell {
+    background-color: #6d28d9;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    text-align: center;
+}
+
+/* Demo 1: Three Columns */
+.equal-three {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Demo 2: Column Spanning and Row Tracks */
+.layout-span {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 80px 120px 70px;
+}
+
+.header-cell {
+    grid-column: 1 / 5;
+    background-color: #4c1d95;
+}
+
+.sidebar-cell {
+    grid-column: 1 / 2;
+    background-color: #7c3aed;
+}
+
+.content-cell {
+    grid-column: 2 / 5;
+    background-color: #5b21b6;
+}
+
+.footer-cell {
+    grid-column: 1 / 5;
+    background-color: #4c1d95;
+}
+
+/* Responsive Layout */
+@media (max-width: 640px) {
+    .equal-three,
+    .layout-span {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .header-cell,
+    .sidebar-cell,
+    .content-cell,
+    .footer-cell {
+        grid-column: auto;
+    }
+}
