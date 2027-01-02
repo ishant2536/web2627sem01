@@ -1,0 +1,137 @@
+# ============================================================================
+# GIT WORKFLOW COMMANDS FOR 40 INDIVIDUAL HTML & CSS PRACTICAL COMMITS
+# Run these commands from inside the HTML-CSS-Practicals/ root folder.
+# ============================================================================
+
+# Step 1: Initialize repository and link to GitHub
+git init
+git branch -M main
+git remote add origin https://github.com/<your-username>/<your-repo-name>.git
+
+# Step 2: Commit root README and instructions
+git add README.md GIT-COMMANDS.txt
+git commit -m "Add README and Git workflow guide"
+
+# Step 3: Commit all 40 practicals individually
+git add 01-personal-profile-card
+git commit -m "Practical 01: Personal Profile Card"
+
+git add 02-login-form
+git commit -m "Practical 02: Login Form"
+
+git add 03-registration-form
+git commit -m "Practical 03: Student Registration Form"
+
+git add 04-product-card
+git commit -m "Practical 04: Product Card"
+
+git add 05-pricing-table
+git commit -m "Practical 05: Pricing Table"
+
+git add 06-restaurant-menu
+git commit -m "Practical 06: Restaurant Menu"
+
+git add 07-portfolio-hero-section
+git commit -m "Practical 07: Portfolio Hero Section"
+
+git add 08-blog-article-card
+git commit -m "Practical 08: Blog Article Card"
+
+git add 09-testimonial-card
+git commit -m "Practical 09: Testimonial Card"
+
+git add 10-contact-page
+git commit -m "Practical 10: Contact Page"
+
+git add 11-resume-layout
+git commit -m "Practical 11: Resume Layout"
+
+git add 12-photo-gallery
+git commit -m "Practical 12: Photo Gallery"
+
+git add 13-responsive-navigation-bar
+git commit -m "Practical 13: Responsive Navigation Bar"
+
+git add 14-landing-page
+git commit -m "Practical 14: Landing Page"
+
+git add 15-faq-section
+git commit -m "Practical 15: FAQ Section"
+
+git add 16-college-event-invitation
+git commit -m "Practical 16: College Event Invitation"
+
+git add 17-college-timetable
+git commit -m "Practical 17: College Timetable"
+
+git add 18-student-marksheet
+git commit -m "Practical 18: Student Marksheet"
+
+git add 19-weather-widget
+git commit -m "Practical 19: Weather Widget"
+
+git add 20-calculator-interface
+git commit -m "Practical 20: Calculator Interface"
+
+git add 21-blog-homepage
+git commit -m "Practical 21: Blog Homepage"
+
+git add 22-dashboard-layout
+git commit -m "Practical 22: Dashboard Layout"
+
+git add 23-food-ordering-card
+git commit -m "Practical 23: Food Ordering Card"
+
+git add 24-travel-destination-page
+git commit -m "Practical 24: Travel Destination Page"
+
+git add 25-music-player-ui
+git commit -m "Practical 25: Music Player UI"
+
+git add 26-social-media-post
+git commit -m "Practical 26: Social Media Post"
+
+git add 27-newsletter-signup
+git commit -m "Practical 27: Newsletter Signup"
+
+git add 28-404-error-page
+git commit -m "Practical 28: 404 Error Page"
+
+git add 29-event-countdown-layout
+git commit -m "Practical 29: Event Countdown Layout"
+
+git add 30-team-members-grid
+git commit -m "Practical 30: Team Members Grid"
+
+git add 31-online-course-card
+git commit -m "Practical 31: Online Course Card"
+
+git add 32-book-review-page
+git commit -m "Practical 32: Book Review Page"
+
+git add 33-fitness-membership-pricing
+git commit -m "Practical 33: Fitness Membership Pricing"
+
+git add 34-cafe-homepage
+git commit -m "Practical 34: Cafe Homepage"
+
+git add 35-technical-documentation-page
+git commit -m "Practical 35: Technical Documentation Page"
+
+git add 36-student-survey-form
+git commit -m "Practical 36: Student Survey Form"
+
+git add 37-image-overlay-card
+git commit -m "Practical 37: Image Overlay Card"
+
+git add 38-css-flexbox-demonstration
+git commit -m "Practical 38: CSS Flexbox Demonstration"
+
+git add 39-css-grid-demonstration
+git commit -m "Practical 39: CSS Grid Demonstration"
+
+git add 40-final-mini-portfolio
+git commit -m "Practical 40: Mini Portfolio Website"
+
+# Step 4: Push all commits to GitHub
+git push -u origin main
