@@ -1,0 +1,181 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f7;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Page Centering Container */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+/* Profile Card Container */
+.profile-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(30, 58, 138, 0.12);
+    text-align: center;
+    padding-bottom: 28px;
+}
+
+/* Top Decorative Banner */
+.card-banner {
+    height: 110px;
+    background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+}
+
+/* Initials Avatar */
+.avatar-circle {
+    width: 96px;
+    height: 96px;
+    margin: -48px auto 14px auto;
+    border-radius: 50%;
+    background-color: #1e293b;
+    color: #ffffff;
+    border: 4px solid #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Header Text */
+.profile-header {
+    padding: 0 24px;
+    margin-bottom: 16px;
+}
+
+.profile-header h1 {
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.student-role {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.college-name {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+/* Bio Section */
+.profile-bio {
+    padding: 0 24px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #475569;
+}
+
+/* Skills Section */
+.skills-section {
+    padding: 0 24px;
+    margin-bottom: 20px;
+}
+
+.skills-section h2,
+.contact-details h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.skills-list li {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #bfdbfe;
+}
+
+/* Contact Details */
+.contact-details {
+    padding: 16px 24px;
+    margin: 0 24px 22px 24px;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #334155;
+}
+
+.contact-details p {
+    margin-bottom: 4px;
+}
+
+/* Action Buttons */
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 24px;
+}
+
+.btn-primary,
+.btn-secondary {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f5f9;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 480px) {
+    .profile-actions {
+        flex-direction: column;
+    }
+}
