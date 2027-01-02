@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 &amp; CSS3 Technical Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="doc-layout">
+
+        <aside class="doc-sidebar">
+            <header class="sidebar-title">CSS3 Docs</header>
+            <nav class="doc-nav">
+                <a href="#introduction">1. Introduction</a>
+                <a href="#box-model">2. CSS Box Model</a>
+                <a href="#flexbox">3. Flexbox Basics</a>
+                <a href="#media-queries">4. Media Queries</a>
+            </nav>
+        </aside>
+
+        <main class="doc-content">
+
+            <section id="introduction" class="doc-section">
+                <h1>1. Introduction to CSS3</h1>
+                <p>
+                    Cascading Style Sheets (CSS3) controls the visual presentation of
+                    HTML documents, including layout, colors, spacing, and typography.
+                    Linking an external stylesheet keeps structure and design separate.
+                </p>
+                <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+            </section>
+
+            <section id="box-model" class="doc-section">
+                <h2>2. The CSS Box Model</h2>
+                <p>
+                    Every HTML element is treated as a rectangular box consisting of
+                    content, padding, border, and margin. Setting box-sizing to
+                    border-box makes width calculations predictable.
+                </p>
+                <pre><code>* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}</code></pre>
+            </section>
+
+            <section id="flexbox" class="doc-section">
+                <h2>3. Flexbox Layout Basics</h2>
+                <p>
+                    Flexbox aligns elements cleanly along a horizontal row or vertical
+                    column while distributing available space automatically.
+                </p>
+                <pre><code>.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}</code></pre>
+            </section>
+
+            <section id="media-queries" class="doc-section">
+                <h2>4. Responsive Media Queries</h2>
+                <p>
+                    Media queries apply targeted CSS rules when the viewport width
+                    crosses a defined breakpoint, ensuring readability on phones.
+                </p>
+                <pre><code>@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
