@@ -1,0 +1,93 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0fdf4;
+    color: #14532d;
+    line-height: 1.6;
+    padding: 50px 18px;
+}
+
+/* Main Container */
+.faq-container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* Header */
+.faq-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #15803d;
+    margin-bottom: 6px;
+}
+
+.faq-header h1 {
+    font-size: 32px;
+    color: #052e16;
+    margin-bottom: 10px;
+}
+
+.intro-text {
+    font-size: 15px;
+    color: #3f6212;
+}
+
+/* Accordion Items */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+    padding: 18px 22px;
+    box-shadow: 0 4px 12px rgba(21, 128, 61, 0.06);
+}
+
+.faq-item summary {
+    font-size: 16px;
+    font-weight: 600;
+    color: #052e16;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 22px;
+    font-weight: 700;
+    color: #15803d;
+    margin-left: 14px;
+}
+
+.faq-item[open] summary::after {
+    content: "-";
+}
+
+.faq-item p {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #dcfce7;
+    font-size: 14px;
+    color: #374151;
+}
