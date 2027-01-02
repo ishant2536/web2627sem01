@@ -1,0 +1,112 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1b4b, #312e81, #4c1d95);
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Centering Stage */
+.countdown-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+    text-align: center;
+}
+
+/* Panel */
+.countdown-panel {
+    max-width: 720px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    padding: 46px 34px;
+}
+
+.event-tag {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+.countdown-panel h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.event-sub {
+    font-size: 16px;
+    color: #e0e7ff;
+    margin-bottom: 36px;
+}
+
+/* Four Timer Blocks */
+.timer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 36px;
+}
+
+.time-block {
+    background-color: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(196, 181, 253, 0.35);
+    border-radius: 14px;
+    padding: 22px 12px;
+}
+
+.time-number {
+    display: block;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.time-unit {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #c4b5fd;
+}
+
+/* CTA Button */
+.notify-btn {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #1e1b4b;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.notify-btn:hover {
+    background-color: #fbbf24;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .timer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .countdown-panel h1 {
+        font-size: 28px;
+    }
+}
