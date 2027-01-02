@@ -1,0 +1,109 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    padding: 40px 18px;
+    line-height: 1.5;
+}
+
+/* Main Container */
+.timetable-container {
+    max-width: 1120px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+/* Header */
+.timetable-header {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.timetable-header h1 {
+    font-size: 26px;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+}
+
+.timetable-header p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* Responsive Table Scroll Wrapper */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* Table Styling */
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 820px;
+    text-align: center;
+}
+
+.schedule-table th,
+.schedule-table td {
+    border: 1px solid #cbd5e1;
+    padding: 13px 10px;
+    font-size: 13px;
+}
+
+.schedule-table thead th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.schedule-table tbody th {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Special Cells */
+.break-cell {
+    background-color: #fef3c7;
+    color: #92400e;
+    font-weight: 700;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.lunch-cell {
+    background-color: #ffedd5;
+    color: #9a3412;
+    font-weight: 700;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.lab-cell {
+    background-color: #dcfce7;
+    color: #166534;
+    font-weight: 600;
+}
+
+/* Footer */
+.timetable-footer {
+    margin-top: 20px;
+    text-align: right;
+    font-size: 13px;
+    color: #64748b;
+}
