@@ -1,0 +1,144 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f5f3ef;
+    color: #292524;
+    line-height: 1.65;
+    padding: 40px 18px;
+}
+
+/* Wrapper */
+.review-wrapper {
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+/* Review Card */
+.book-review {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 36px;
+    background-color: #ffffff;
+    border: 1px solid #e7e5e4;
+    border-radius: 14px;
+    padding: 36px;
+    box-shadow: 0 12px 28px rgba(41, 37, 36, 0.08);
+}
+
+/* Styled Book Cover Placeholder */
+.book-cover {
+    background: linear-gradient(155deg, #1e293b, #334155);
+    color: #f8fafc;
+    border-radius: 10px;
+    padding: 30px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 360px;
+    border-left: 10px solid #d97706;
+}
+
+.edition {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #fbbf24;
+}
+
+.book-cover h2 {
+    font-size: 26px;
+    line-height: 1.25;
+}
+
+.book-cover p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+/* Details Column */
+.genre-label {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #b45309;
+    margin-bottom: 6px;
+}
+
+.review-details h1 {
+    font-size: 30px;
+    color: #1c1917;
+    margin-bottom: 4px;
+}
+
+.author-line {
+    font-style: italic;
+    font-size: 15px;
+    color: #57534e;
+    margin-bottom: 14px;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e7e5e4;
+}
+
+.stars {
+    color: #d97706;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.score {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #44403c;
+}
+
+.summary-block,
+.review-block {
+    margin-bottom: 20px;
+}
+
+.summary-block h2,
+.review-block h2 {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #1c1917;
+    margin-bottom: 8px;
+}
+
+.summary-block p,
+.review-block p {
+    font-size: 15px;
+    color: #44403c;
+}
+
+/* Responsive Layout */
+@media (max-width: 720px) {
+    .book-review {
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+
+    .book-cover {
+        min-height: 220px;
+    }
+}
