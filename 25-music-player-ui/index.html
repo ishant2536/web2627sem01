@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="player-stage">
+
+        <section class="music-player" aria-label="Music Player">
+
+            <header class="player-top">
+                <span class="status-text">Now Playing</span>
+                <span class="playlist-text">Lo-Fi Coding Beats</span>
+            </header>
+
+            <div class="album-cover">
+                <div class="vinyl-ring">
+                    <div class="vinyl-center"></div>
+                </div>
+            </div>
+
+            <div class="track-details">
+                <h1 class="track-title">Midnight Compiler</h1>
+                <p class="artist-name">Arjun &amp; The Synth Collective</p>
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="time-stamps">
+                    <span>02:14</span>
+                    <span>03:48</span>
+                </div>
+            </div>
+
+            <div class="controls-row">
+                <button type="button" class="ctrl-btn" aria-label="Shuffle">&#8645;</button>
+                <button type="button" class="ctrl-btn" aria-label="Previous Track">&#9664;&#9664;</button>
+                <button type="button" class="play-btn" aria-label="Play">&#9654;</button>
+                <button type="button" class="ctrl-btn" aria-label="Next Track">&#9654;&#9654;</button>
+                <button type="button" class="ctrl-btn" aria-label="Repeat">&#8635;</button>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
