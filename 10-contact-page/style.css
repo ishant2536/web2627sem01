@@ -1,0 +1,149 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.contact-page {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Page Intro */
+.page-intro {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.page-intro h1 {
+    font-size: 34px;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.page-intro p {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* Two-Column Contact Layout */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.3fr;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* Left Info Panel */
+.contact-info-panel {
+    background-color: #1e3a8a;
+    color: #f8fafc;
+    padding: 36px 30px;
+}
+
+.contact-info-panel h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.panel-note {
+    font-size: 14px;
+    color: #bfdbfe;
+    margin-bottom: 28px;
+}
+
+.info-item {
+    margin-bottom: 22px;
+}
+
+.info-item h3 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #93c5fd;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+/* Right Form Panel */
+.contact-form-panel {
+    padding: 36px 34px;
+}
+
+.contact-form-panel h2 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 22px;
+}
+
+.form-field {
+    margin-bottom: 16px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    font-family: inherit;
+    font-size: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #1e3a8a;
+}
+
+.send-btn {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Responsive Layout */
+@media (max-width: 780px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-panel,
+    .contact-info-panel {
+        padding: 28px 22px;
+    }
+}
