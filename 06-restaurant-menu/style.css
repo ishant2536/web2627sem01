@@ -1,0 +1,124 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f4efe6;
+    color: #2f241c;
+    padding: 40px 16px;
+    line-height: 1.6;
+}
+
+/* Menu Card Container */
+.menu-sheet {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #fffdf9;
+    border: 2px solid #c5a880;
+    padding: 42px 44px;
+    box-shadow: 0 12px 30px rgba(47, 36, 28, 0.1);
+}
+
+/* Header */
+.menu-header {
+    text-align: center;
+    border-bottom: 2px solid #c5a880;
+    padding-bottom: 22px;
+    margin-bottom: 34px;
+}
+
+.established {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #9a6b3e;
+    margin-bottom: 6px;
+}
+
+.menu-header h1 {
+    font-size: 36px;
+    color: #3d2314;
+    margin-bottom: 6px;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: 16px;
+    color: #6b5344;
+}
+
+/* Category Section */
+.menu-category {
+    margin-bottom: 32px;
+}
+
+.menu-category h2 {
+    font-size: 22px;
+    color: #7c2d12;
+    border-bottom: 1px solid #e7d8c3;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* Menu Item Row */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px dotted #d6c5ae;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.item-details h3 {
+    font-size: 17px;
+    color: #2f241c;
+    margin-bottom: 4px;
+}
+
+.item-details p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #6b5e55;
+}
+
+.item-price {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #7c2d12;
+    white-space: nowrap;
+}
+
+/* Footer */
+.menu-footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #e7d8c3;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #78716c;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .menu-sheet {
+        padding: 26px 20px;
+    }
+
+    .menu-header h1 {
+        font-size: 28px;
+    }
+}
