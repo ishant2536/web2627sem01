@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-shell">
+
+        <aside class="sidebar">
+            <div class="sidebar-brand">CampusAdmin</div>
+            <nav class="sidebar-nav">
+                <a href="#" class="active">Overview</a>
+                <a href="#">Students</a>
+                <a href="#">Courses</a>
+                <a href="#">Attendance</a>
+                <a href="#">Examinations</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-panel">
+
+            <header class="topbar">
+                <h1>Academic Overview</h1>
+                <div class="admin-pill">Dr. R. Sen &bull; Admin</div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <p class="stat-label">Total Students</p>
+                    <p class="stat-number">1,248</p>
+                    <span class="stat-note positive">+6.4% this semester</span>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-label">Active Courses</p>
+                    <p class="stat-number">42</p>
+                    <span class="stat-note">4 Departments</span>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-label">Average Attendance</p>
+                    <p class="stat-number">89.2%</p>
+                    <span class="stat-note positive">+2.1% vs last month</span>
+                </article>
+
+                <article class="stat-card">
+                    <p class="stat-label">Pending Submissions</p>
+                    <p class="stat-number">18</p>
+                    <span class="stat-note warning">Due this week</span>
+                </article>
+            </section>
+
+            <section class="content-card">
+                <h2>Recent Practical Submissions</h2>
+                <div class="table-scroll">
+                    <table class="activity-table">
+                        <thead>
+                            <tr>
+                                <th>Student</th>
+                                <th>Subject</th>
+                                <th>Assignment</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Aarav Verma</td>
+                                <td>Web Design</td>
+                                <td>40 HTML/CSS Programs</td>
+                                <td><span class="status approved">Verified</span></td>
+                            </tr>
+                            <tr>
+                                <td>Diya Sharma</td>
+                                <td>C Programming</td>
+                                <td>Matrix Operations Lab</td>
+                                <td><span class="status pending">Under Review</span></td>
+                            </tr>
+                            <tr>
+                                <td>Karan Patel</td>
+                                <td>Web Design</td>
+                                <td>Responsive Navbar</td>
+                                <td><span class="status approved">Verified</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
