@@ -1,0 +1,199 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #faf6f1;
+    color: #3b281c;
+    line-height: 1.65;
+}
+
+/* Container */
+.container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+/* Navigation */
+.cafe-nav {
+    background-color: #2b1a12;
+    padding: 18px 0;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cafe-brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #f5deb3;
+    text-decoration: none;
+}
+
+.nav-links {
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #e7d7c9;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #f5deb3;
+}
+
+/* Hero Section */
+.cafe-hero {
+    background: linear-gradient(135deg, #4a2c1d, #7c4a2d);
+    color: #fff8f0;
+    text-align: center;
+    padding: 84px 0;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-kicker {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #f3d5b5;
+    margin-bottom: 12px;
+}
+
+.cafe-hero h1 {
+    font-size: 38px;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.cafe-hero p {
+    font-size: 16px;
+    color: #f5e6d8;
+    margin-bottom: 28px;
+}
+
+.hero-btn {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    background-color: #f5deb3;
+    color: #2b1a12;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.hero-btn:hover {
+    background-color: #ffffff;
+}
+
+/* Featured Menu */
+.menu-section {
+    padding: 64px 0;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 36px;
+    color: #2b1a12;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.cafe-item {
+    background-color: #ffffff;
+    border: 1px solid #e6d7c8;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+.cafe-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cafe-item p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #6b5344;
+    margin-bottom: 16px;
+}
+
+.price {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #7c4a2d;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 0 0 60px 0;
+}
+
+.visit-box {
+    background-color: #f2e8dc;
+    border-radius: 14px;
+    padding: 36px 28px;
+    text-align: center;
+}
+
+.visit-box h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.visit-box p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #5c4033;
+    margin-bottom: 6px;
+}
+
+/* Footer */
+.cafe-footer {
+    background-color: #2b1a12;
+    color: #d6c5b5;
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* Responsive Layout */
+@media (max-width: 780px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-flex {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cafe-hero h1 {
+        font-size: 28px;
+    }
+}
