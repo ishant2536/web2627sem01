@@ -1,0 +1,119 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* Main Container */
+.demo-container {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Individual Demo Section */
+.demo-block {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.demo-block h2 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.code-note {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    color: #2563eb;
+    margin-bottom: 16px;
+}
+
+/* Flex Container Base */
+.flex-box {
+    display: flex;
+    background-color: #eff6ff;
+    border: 2px dashed #93c5fd;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+/* Flex Items */
+.item {
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 16px 24px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Demo 1 */
+.space-between-demo {
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Demo 2 */
+.center-demo {
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    height: 150px;
+}
+
+/* Demo 3 */
+.wrap-demo {
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.wide-item {
+    min-width: 180px;
+    flex: 1;
+}
+
+/* Demo 4 */
+.bottom-demo {
+    align-items: flex-end;
+    gap: 16px;
+    height: 140px;
+}
+
+.tall-item {
+    padding-top: 38px;
+    padding-bottom: 38px;
+    background-color: #1d4ed8;
+}
