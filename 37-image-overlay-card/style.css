@@ -1,0 +1,105 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #18181b;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Centering Stage */
+.overlay-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+/* Overlay Card */
+.overlay-card {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    height: 520px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: flex-end;
+}
+
+/* Layered Scenic Gradient Background */
+.card-backdrop {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 75% 25%, #fbbf24 0%, transparent 32%),
+        linear-gradient(160deg, #9a3412 0%, #7c2d12 45%, #1e1b4b 100%);
+}
+
+/* Dark Readability Overlay */
+.dark-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.88) 0%,
+        rgba(0, 0, 0, 0.35) 55%,
+        rgba(0, 0, 0, 0.1) 100%
+    );
+}
+
+/* Foreground Text */
+.overlay-content {
+    position: relative;
+    z-index: 2;
+    padding: 32px 28px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: rgba(251, 191, 36, 0.2);
+    border: 1px solid #fbbf24;
+    color: #fde68a;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.overlay-content h1 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+.overlay-content p {
+    font-size: 14px;
+    color: #e4e4e7;
+    margin-bottom: 20px;
+}
+
+.overlay-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #18181b;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.overlay-btn:hover {
+    background-color: #fde68a;
+}
