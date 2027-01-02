@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="registration-wrapper">
+
+        <section class="registration-box">
+
+            <header class="form-header">
+                <h1>Student Registration Form</h1>
+                <p>Complete the details below to enroll in the academic semester.</p>
+            </header>
+
+            <form class="registration-form" action="#" method="post">
+
+                <div class="input-row">
+                    <div class="field-group">
+                        <label for="full-name">Full Name</label>
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="full_name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@domain.com"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="field-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+91 98765 43210"
+                            required
+                        >
+                    </div>
+
+                    <div class="field-group">
+                        <label for="course">Select Course</label>
+                        <select id="course" name="course" required>
+                            <option value="">-- Choose a course --</option>
+                            <option value="btech-cse">B.Tech Computer Science</option>
+                            <option value="btech-it">B.Tech Information Technology</option>
+                            <option value="btech-ece">B.Tech Electronics</option>
+                            <option value="bca">Bachelor of Computer Applications</option>
+                        </select>
+                    </div>
+                </div>
+
+                <fieldset class="gender-fieldset">
+                    <legend>Gender</legend>
+                    <div class="radio-group">
+                        <label for="male">
+                            <input type="radio" id="male" name="gender" value="male" required>
+                            <span>Male</span>
+                        </label>
+                        <label for="female">
+                            <input type="radio" id="female" name="gender" value="female">
+                            <span>Female</span>
+                        </label>
+                        <label for="other">
+                            <input type="radio" id="other" name="gender" value="other">
+                            <span>Other</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="input-row">
+                    <div class="field-group">
+                        <label for="password">Create Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Minimum 8 characters"
+                            required
+                        >
+                    </div>
+
+                    <div class="field-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm_password"
+                            placeholder="Re-enter password"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Register Student</button>
+                    <button type="reset" class="reset-btn">Clear Form</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

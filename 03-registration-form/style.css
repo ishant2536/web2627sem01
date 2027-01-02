@@ -1,0 +1,174 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f3f0f9;
+    color: #2d2a3e;
+    line-height: 1.5;
+}
+
+/* Wrapper */
+.registration-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 16px;
+}
+
+/* Form Card */
+.registration-box {
+    width: 100%;
+    max-width: 680px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    border-top: 6px solid #6d28d9;
+    padding: 34px 36px;
+    box-shadow: 0 12px 30px rgba(109, 40, 217, 0.1);
+}
+
+/* Header */
+.form-header {
+    margin-bottom: 26px;
+    border-bottom: 1px solid #ede9fe;
+    padding-bottom: 16px;
+}
+
+.form-header h1 {
+    font-size: 26px;
+    color: #4c1d95;
+    margin-bottom: 4px;
+}
+
+.form-header p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Two-Column Grid Rows */
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.field-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.field-group input,
+.field-group select {
+    padding: 11px 12px;
+    font-size: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+.field-group input:focus,
+.field-group select:focus {
+    outline: none;
+    border-color: #6d28d9;
+    background-color: #ffffff;
+}
+
+/* Gender Fieldset */
+.gender-fieldset {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+}
+
+.gender-fieldset legend {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    padding: 0 6px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 24px;
+    margin-top: 6px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Buttons */
+.form-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.submit-btn,
+.reset-btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.submit-btn {
+    background-color: #6d28d9;
+    color: #ffffff;
+    flex: 2;
+}
+
+.submit-btn:hover {
+    background-color: #5b21b6;
+}
+
+.reset-btn {
+    background-color: #ede9fe;
+    color: #4c1d95;
+    flex: 1;
+}
+
+.reset-btn:hover {
+    background-color: #ddd6fe;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .registration-box {
+        padding: 24px 20px;
+    }
+
+    .input-row {
+        grid-template-columns: 1fr;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+}
