@@ -1,0 +1,121 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ecfeff;
+    color: #164e63;
+    line-height: 1.6;
+}
+
+/* Centering Stage */
+.newsletter-stage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+/* Newsletter Card */
+.newsletter-box {
+    width: 100%;
+    max-width: 620px;
+    background-color: #ffffff;
+    border: 1px solid #a5f3fc;
+    border-radius: 18px;
+    padding: 44px 38px;
+    text-align: center;
+    box-shadow: 0 14px 34px rgba(8, 145, 178, 0.12);
+}
+
+.pill-label {
+    display: inline-block;
+    background-color: #cffafe;
+    color: #0e7490;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.newsletter-box h1 {
+    font-size: 32px;
+    color: #083344;
+    margin-bottom: 12px;
+}
+
+.lead-text {
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 28px;
+}
+
+/* Accessible Hidden Label */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* Inline Subscription Form */
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 13px 16px;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+.subscribe-form input:focus {
+    outline: none;
+    border-color: #0891b2;
+}
+
+.subscribe-form button {
+    background-color: #0891b2;
+    color: #ffffff;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.subscribe-form button:hover {
+    background-color: #0e7490;
+}
+
+.trust-note {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 560px) {
+    .newsletter-box {
+        padding: 32px 22px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+    }
+}
