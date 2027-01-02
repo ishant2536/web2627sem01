@@ -1,0 +1,126 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 36px 16px;
+}
+
+/* Wrapper */
+.survey-wrapper {
+    max-width: 660px;
+    margin: 0 auto;
+}
+
+/* Card */
+.survey-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 34px 36px;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+/* Header */
+.survey-header {
+    margin-bottom: 26px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 16px;
+}
+
+.survey-header h1 {
+    font-size: 26px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.survey-header p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    font-family: inherit;
+    font-size: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0284c7;
+}
+
+/* Fieldsets for Radio and Checkbox */
+.choice-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+}
+
+.choice-fieldset legend {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    padding: 0 6px;
+}
+
+.choice-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+/* Submit Button */
+.submit-survey-btn {
+    width: 100%;
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-survey-btn:hover {
+    background-color: #0369a1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 540px) {
+    .survey-card {
+        padding: 24px 20px;
+    }
+}

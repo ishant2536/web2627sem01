@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Feedback Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="survey-wrapper">
+
+        <section class="survey-card">
+
+            <header class="survey-header">
+                <h1>Student Lab Feedback Survey</h1>
+                <p>Share your feedback to help improve the Web Designing Practical Lab.</p>
+            </header>
+
+            <form action="#" method="post" class="survey-form">
+
+                <div class="form-group">
+                    <label for="student-name">Student Name</label>
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="student_name"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="student-email">College Email</label>
+                    <input
+                        type="email"
+                        id="student-email"
+                        name="student_email"
+                        placeholder="student@college.edu"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="semester">Current Semester</label>
+                    <select id="semester" name="semester" required>
+                        <option value="">-- Select Semester --</option>
+                        <option value="sem1">Semester 1</option>
+                        <option value="sem2">Semester 2</option>
+                        <option value="sem3">Semester 3</option>
+                        <option value="sem4">Semester 4</option>
+                    </select>
+                </div>
+
+                <fieldset class="choice-fieldset">
+                    <legend>How would you rate the lab sessions overall?</legend>
+                    <label class="choice-item">
+                        <input type="radio" name="rating" value="excellent" required>
+                        <span>Excellent</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="radio" name="rating" value="good">
+                        <span>Good</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="radio" name="rating" value="average">
+                        <span>Average</span>
+                    </label>
+                </fieldset>
+
+                <fieldset class="choice-fieldset">
+                    <legend>Which topics did you find most helpful? (Select all that apply)</legend>
+                    <label class="choice-item">
+                        <input type="checkbox" name="topics" value="semantic-html">
+                        <span>Semantic HTML5 Structure</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="checkbox" name="topics" value="flexbox">
+                        <span>CSS Flexbox Layouts</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="checkbox" name="topics" value="grid">
+                        <span>CSS Grid Systems</span>
+                    </label>
+                    <label class="choice-item">
+                        <input type="checkbox" name="topics" value="responsive">
+                        <span>Responsive Media Queries</span>
+                    </label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="suggestions">Additional Suggestions</label>
+                    <textarea
+                        id="suggestions"
+                        name="suggestions"
+                        rows="4"
+                        placeholder="Share any comments or topic requests..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-survey-btn">
+                    Submit Feedback
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
