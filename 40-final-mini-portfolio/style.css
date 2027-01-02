@@ -1,0 +1,261 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #0f172a;
+    background-color: #ffffff;
+    line-height: 1.65;
+}
+
+/* Container */
+.container {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+/* Header */
+.site-header {
+    background-color: #0f172a;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #14b8a6;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #14b8a6;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #134e4a);
+    color: #ffffff;
+    padding: 88px 0;
+}
+
+.hero-inner {
+    max-width: 720px;
+}
+
+.hero-intro {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: #5eead4;
+    margin-bottom: 10px;
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.hero-copy {
+    font-size: 17px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 14px;
+}
+
+/* Shared Buttons */
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #14b8a6;
+    color: #0f172a;
+}
+
+.btn-primary:hover {
+    background-color: #2dd4bf;
+}
+
+.btn-secondary {
+    border: 1px solid #94a3b8;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    border-color: #14b8a6;
+    color: #5eead4;
+}
+
+/* Sections */
+.section {
+    padding: 64px 0;
+}
+
+.alt-bg {
+    background-color: #f8fafc;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #0f172a;
+    margin-bottom: 22px;
+}
+
+.about-text {
+    font-size: 16px;
+    color: #475569;
+    max-width: 780px;
+}
+
+/* Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.skill-pill {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #14b8a6;
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 26px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.project-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 16px;
+}
+
+.tech-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #0f766e;
+    text-transform: uppercase;
+}
+
+/* Contact Section */
+.contact-box {
+    text-align: center;
+}
+
+.contact-box p {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.contact-box .btn-secondary {
+    color: #0f172a;
+    border-color: #cbd5e1;
+}
+
+.contact-box .btn-secondary:hover {
+    background-color: #e2e8f0;
+    color: #0f172a;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* Responsive Layout */
+@media (max-width: 780px) {
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-cta,
+    .contact-links {
+        flex-direction: column;
+    }
+}
