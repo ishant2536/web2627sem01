@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.65;
+}
+
+/* Hero Banner */
+.destination-hero {
+    background: linear-gradient(135deg, #0f766e, #155e75, #1e3a8a);
+    color: #ffffff;
+    text-align: center;
+    padding: 84px 20px;
+}
+
+.region-label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #99f6e4;
+    margin-bottom: 10px;
+}
+
+.destination-hero h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    color: #e0f2fe;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Main Content Container */
+.guide-container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 48px 22px;
+}
+
+.guide-container h2 {
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 14px;
+}
+
+.intro-block {
+    margin-bottom: 40px;
+}
+
+.intro-block p {
+    font-size: 16px;
+    color: #475569;
+}
+
+/* Highlights Grid */
+.highlights-section {
+    margin-bottom: 42px;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.highlight-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #0d9488;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.highlight-card h3 {
+    font-size: 18px;
+    color: #134e4a;
+    margin-bottom: 8px;
+}
+
+.highlight-card p {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* Travel Info and Itinerary Split */
+.info-and-itinerary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.travel-facts,
+.itinerary-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+.travel-facts ul,
+.itinerary-list {
+    padding-left: 20px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.travel-facts li,
+.itinerary-list li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+.guide-footer {
+    text-align: center;
+    padding: 24px;
+    background-color: #0f172a;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .highlights-grid,
+    .info-and-itinerary {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-hero h1 {
+        font-size: 34px;
+    }
+}
